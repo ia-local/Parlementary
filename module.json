@@ -1,0 +1,52 @@
+{
+  "gameplay_modules": [
+    {
+      "titre": "🛡️ REGISTRE SOUVERAIN & IDENTITÉ (Kernel ID)",
+      "fonctions": [
+        "Certification des acquis cognitifs (Diplômes, Expériences)",
+        "Génération de l'empreinte cryptographique du RIB (TVA_RIB_Synchronizer)",
+        "Gestion du Safety Lock (Protection des paliers de revenus acquis)"
+      ]
+    },
+    {
+      "titre": "💎 MINEUR DE VALEUR COGNITIVE (UTMi Engine)",
+      "fonctions": [
+        "Conversion des interactions textuelles/techniques en UTMi",
+        "Analyse de la complexité et de l'impact des tâches",
+        "Monitoring du ratio 'Effort / Valeur Ajoutée'"
+      ]
+    },
+    {
+      "titre": "📊 TRÉSORERIE CIRCULAIRE & FISCALITÉ (TCN)",
+      "fonctions": [
+        "Collecte automatisée de la Taxe IA (6.8%)",
+        "Injection des bonus de Circularité (Subvention TCN +10%)",
+        "Arbitrage du Fonds de Solidarité RUP"
+      ]
+    },
+    {
+      "titre": "🏙️ URBANISME DYNAMIQUE (CityBuilder)",
+      "fonctions": [
+        "Zonage : Résidentiel, IA-Clusters, Fermes de Données Vertes",
+        "Calcul de l'empreinte carbone et de l'indice de bonheur numérique",
+        "Maintenance des infrastructures par l'affectation de citoyens"
+      ]
+    },
+    {
+      "titre": "📈 LADDER DE PROGRESSION SOCIALE (RUP Ladder)",
+      "fonctions": [
+        "Gestion des paliers de 1 à 10 (Survie à Souveraineté)",
+        "Calcul du Revenu de Base Progressif (750€ à 7500€)",
+        "Validation des 'Quêtes Civiques' pour le Level Up"
+      ]
+    },
+    {
+      "titre": "📜 ARCHIVES JURIDIQUES & AUDIT (Policy Ledger)",
+      "fonctions": [
+        "Vérification de la conformité au Code Civil et à la DDHC",
+        "Édition des Bulletins de Paie Numériques",
+        "Traçabilité totale des flux financiers du cycle de 28 jours"
+      ]
+    }
+  ]
+}
