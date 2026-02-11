@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVNU | Revenu Universel Progressif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="gov-header">
+        <div class="gov-logo">
+            République<br>du Numérique
+        </div>
+        <nav class="gov-nav">
+            <a href="index.html">Vision</a>
+            <a href="economie.html">Économie circulaire</a>
+            <a href="cvnu.html">CV numérique</a>
+            <a href="rup.html" class="active">Revenu universel</a>
+            <a href="equipe.html">Équipe</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+        
+        <aside class="left-aside" id="dynamic-sidebar">
+            <div class="loader" style="padding:1rem; color:#666;">
+                Synchronisation Grille RUP...
+            </div>
+        </aside>
+
+        <div class="main-viewer" id="dynamic-content">
+            </div>
+
+    </main>
+
+    <div class="floating-btn">
+        <span>Besoin d'aide ?</span>
+    </div>
+
+    <footer class="hud-footer">
+        <p>&copy; 2026 CVNU - Protocole LÉGALIS-FR. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script type="module" src="utms_calculator.js"></script>
+    <script type="module" src="circular_tax_engine.js"></script>
+    <script type="module" src="CORE_SYSTEM_CVNU.js"></script>
+    
+    <script type="module" src="modal_helper.js"></script>
+</body>
+</html>
